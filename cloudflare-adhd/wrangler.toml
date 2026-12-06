@@ -1,0 +1,10 @@
+name = "adhd-brain-training"
+compatibility_date = "2026-12-05"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "adhd-brain-users"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+migrations_dir = "../drizzle"
